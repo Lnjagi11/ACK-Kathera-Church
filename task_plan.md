@@ -12,16 +12,16 @@
 - [x] Connect GitHub account.
 - [x] Create GitHub repository.
 - [x] Connect Lovable to GitHub repository.
-- [ ] Create project constitution.
-- [ ] Create task plan.
-- [ ] Establish architecture documentation.
+- [x] Create project constitution.
+- [x] Create task plan.
+- [x] Establish architecture documentation.
 - [ ] Establish security documentation.
 - [ ] Verify GitHub synchronisation with a test change.
 
 ## Phase 1 — Architecture and design planning
 
 - [ ] Inspect the generated project structure.
-- [ ] Confirm frontend framework and dependencies.
+- [x] Confirm frontend framework and dependencies.
 - [ ] Design the application architecture.
 - [ ] Define routing and navigation.
 - [ ] Define reusable UI components.
