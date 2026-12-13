@@ -25,9 +25,9 @@
 - [ ] Design the application architecture.
 - [ ] Define routing and navigation.
 - [ ] Define reusable UI components.
-- [ ] Define typography, colours and design tokens.
-- [ ] Define responsive breakpoints.
-- [ ] Plan animation and accessibility standards.
+- [x] Define typography, colours and design tokens.
+- [x] Define responsive breakpoints.
+- [x] Plan animation and accessibility standards.
 - [ ] Review and approve the architecture before implementation.
 
 **Deliverable:** Approved frontend architecture and design system.
