@@ -225,3 +225,51 @@ This document is a proposed architecture, not an approved final implementation.
 Any significant architectural changes must be explained, reviewed and documented before implementation.
 
 **Final objective:** A clean, understandable, maintainable and secure system that can be operated by authorised church administrators over the long term.
+## 12. Approved development strategy
+
+The project will follow a phased frontend-first development strategy.
+
+### Phase A — Public frontend
+
+Build and validate the public-facing website before implementing backend functionality.
+
+Scope:
+- Homepage and public pages.
+- Navigation and responsive layouts.
+- Design system and reusable components.
+- Animations and visual interactions.
+- Multilingual frontend structure.
+- Placeholder content where official information is unavailable.
+
+The initial frontend must not contain fake authentication, simulated payment processing or misleading functional forms.
+
+### Phase B — Backend
+
+After the public frontend structure is reviewed and approved, integrate Supabase.
+
+Scope:
+- PostgreSQL database.
+- Authentication.
+- Storage.
+- Row Level Security.
+- Secure server-side operations.
+
+### Phase C — Administration dashboard
+
+Implement the protected dashboard and role-based content management.
+
+### Phase D — Interactive functionality
+
+Implement approved forms, events, sermons, giving information and integrations.
+
+### Phase E — Security and production readiness
+
+Conduct security assessments, accessibility checks, performance testing, deployment verification and final handover.
+
+### Architecture decision
+
+Supabase remains the selected backend.
+
+Cloudflare Workers is a potential deployment target, subject to compatibility testing with the selected TanStack Start configuration.
+
+The public frontend must remain maintainable and must not require a complete rewrite when the backend is introduced.
